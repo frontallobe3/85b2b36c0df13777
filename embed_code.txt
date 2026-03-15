@@ -1,0 +1,8 @@
+Video URL:
+https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/85b2b36c0df13777/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/85b2b36c0df13777/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (MoviesVerse.me): https://user-images.lasyhost.tech/subtitles/ba211f66dca0c9f593748b8f6ba14e1f.srt
